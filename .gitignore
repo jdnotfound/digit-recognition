@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+models/*.h5
+models/*.keras
+.env
